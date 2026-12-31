@@ -1,4 +1,5 @@
----
+máximiliano <img width="1920" height="1200" alt="8102" src="https://github.com/user-attachments/assets/f73b3b22-7fb4-4336-a1f2-41c34a35bb5f" />
+
 manufacturer: 
     - sony
 
